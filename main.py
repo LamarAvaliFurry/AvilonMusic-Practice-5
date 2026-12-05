@@ -801,8 +801,8 @@ async def run_ytdlp(extra, *, timeout, limit=16 * 1024 * 1024):
             shutil.copyfile(args[index], copy_path)
             if os.name != 'nt': os.chmod(copy_path, 0o600)
             args[index] = copy_path
-            # yt-dlp applies this independently of the duration/size match filter.
-            # Only public and unlisted recordings are playable with the shared account.
+            # yt-dlp застосовує цю перевірку окремо від фільтра тривалості й розміру.
+            # Зі спільного облікового запису можна відтворювати відкриті записи та записи з доступом за посиланням.
             option = '--match-filter' if target.startswith('ytsearch') else '--break-match-filters'
             args += [option, YOUTUBE_ACCESS_FILTER]
             result = await run_process(args + extra, timeout=timeout, limit=limit)
