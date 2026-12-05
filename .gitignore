@@ -1,0 +1,12 @@
+.env
+*.env
+cookies*.txt
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite*
+*.log*
+temp_audio/
+temp_covers/
+cache/
