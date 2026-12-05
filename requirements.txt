@@ -1,0 +1,7 @@
+discord.py[voice]
+aiohttp
+psutil
+python-dotenv
+Pillow
+yt-dlp[default]
+truststore
